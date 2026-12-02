@@ -126,7 +126,7 @@ Please note that we are unable to provide individual assessments of applicant el
 
 
 ## Search status
-Accepting applications.
+Currently reviewing applications. Late applications may be considered.
 
 ## Responses to questions
 
