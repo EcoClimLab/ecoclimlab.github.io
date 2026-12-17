@@ -61,7 +61,7 @@ We are committed to providing paid research opportunities. All positions are pai
 
 [**Postdoctoral Fellowship in Temperate Forest Biomass Dynamics – ForestGEO and GEO-TREES**](/visit-join/2026-temperate-forest-postdoc/) - Currently reviewing applications. Late applications may be considered.
 
-[**Advanced Internship in Tropical Tree Growth – ForestGEO**](/visit-join/2026-tropical-dendro-intern/) - Currently reviewing applications. Late applications may be considered.
+[**Advanced Internship in Tropical Tree Growth – ForestGEO**](/visit-join/2026-tropical-dendro-intern/) - Applications closed.
 
 [**Smithsonian Fellowships**](https://fellowships.si.edu/fellowship-programs) -
 Smithsonian offers fellowships for interns, graduate students, and postdoctoral fellows. Particularly relevant is the [Smithsonian Institution Fellowship Program (SIFP)](https://fellowships.si.edu/opportunity/smithsonian-institution-fellowship-program-sifp). Interested applicants should contact Dr. Anderson-Teixeira. 
